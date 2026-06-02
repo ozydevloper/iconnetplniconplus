@@ -12,11 +12,12 @@ import { TypographyP } from "../ui/typography";
 import { useState } from "react";
 import {
   Dialog,
+  DialogClose,
   DialogContent,
   DialogTitle,
   DialogTrigger,
 } from "../ui/dialog";
-import { VisuallyHidden } from "radix-ui";
+import { X } from "lucide-react";
 
 const PromoPahe = () => {
   const [open, setOpen] = useState<boolean>(false);
@@ -49,12 +50,19 @@ const PromoPahe = () => {
           </DialogTrigger>
           <DialogContent className="max-w-5xl w-full h-screen max-h-screen p-4 bg-black/95 flex items-center justify-center">
             <DialogTitle className="sr-only">Promo Pahe</DialogTitle>
+
+            {/* Tombol close eksplisit */}
+            <DialogClose className="absolute top-4 right-4 z-50 rounded-full bg-white/20 p-2 text-white hover:bg-white/40">
+              <X className="h-5 w-5" />
+            </DialogClose>
+
             <div className="relative w-full h-full">
               <Image
                 src="/promoPahe.png"
                 alt="Promo Pahe Detail"
                 fill
                 className="object-contain"
+                sizes="100vw"
                 priority
               />
             </div>
