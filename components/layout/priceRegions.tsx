@@ -241,9 +241,6 @@ export default function PriceRegion() {
               <CardTitle className="text-center text-md sm:lg md:text-xl ">
                 <h1>Harga Area {region}</h1>
               </CardTitle>
-              {/* <CardDescription className="text-center text-sm md:text-lg">
-          <TypographyP>Tersedia berbagai pilihan kecepatan untuk mendukung aktifitas digital harian Anda.</TypographyP>
-        </CardDescription> */}
             </CardHeader>
             <CardContent
               className={`w-full h-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 justify-center`}

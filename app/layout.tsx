@@ -9,6 +9,7 @@ import QnA from "@/components/layout/qna";
 import SyaratDanKetentuan from "@/components/common/syaratNketentuan";
 import Footer from "@/components/layout/footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PromoPahe from "@/components/layout/promoPahe";
 
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -50,6 +51,7 @@ export default function RootLayout({
         <WhatsAppButton />
         <Banner />
         <PriceRegion />
+        <PromoPahe />
         <SyaratDanKetentuan />
         <QnA />
         <Footer />
